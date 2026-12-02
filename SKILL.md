@@ -32,7 +32,7 @@ Use it for any task involving:
 2. Read the part you need (table below). Do not load everything for a narrow task.
 3. For diagnosis, start with `docs/22`–`docs/24`.
 4. For strategy, read `docs/21-unified-strategy.md` before recommending anything.
-5. For platform questions, read `docs/15`–`docs/18` rather than generalising.
+5. For platform questions, read `docs/15`–`docs/18` and `docs/42`, rather than generalising.
 
 ## Map
 
@@ -47,12 +47,13 @@ Use it for any task involving:
 | SEO structured data | `docs/07-seo-structured-data.md` |
 | SEO links, digital PR, measurement | `docs/08-seo-links-measurement.md` |
 | SEO audits, updates, recovery, enterprise | `docs/39-seo-audits-and-updates.md` |
-| SEO specialisms: local, ecommerce, international, media, migrations | `docs/36-seo-specialisms.md` |
+| SEO specialisms (local, ecommerce, international, media, migrations) | `docs/36-seo-specialisms.md` |
 | AEO architecture and answer systems | `docs/09-aeo-architecture.md` |
 | AEO snippets, PAA and answer features | `docs/10-aeo-snippets-and-paa.md` |
 | AEO direct answers and voice | `docs/11-aeo-direct-answers-and-voice.md` |
 | AEO trust, credibility, industries | `docs/12-aeo-trust-and-industry.md` |
 | AEO measurement and audits | `docs/37-aeo-measurement-and-audits.md` |
+| AEO question patterns and templates | `docs/40-aeo-question-patterns.md` |
 | GEO retrieval, grounding, citation | `docs/13-geo-architecture.md` |
 | GEO crawlers, controls, llms.txt | `docs/14-geo-crawlers-and-controls.md` |
 | GEO: Google AI Overviews, AI Mode, Gemini | `docs/15-geo-google-platforms.md` |
@@ -63,6 +64,7 @@ Use it for any task involving:
 | GEO: measurement, experiments, audits | `docs/20-geo-measurement-and-audits.md` |
 | GEO: agentic commerce, feeds, multimodal | `docs/38-geo-agentic-and-multimodal.md` |
 | Unified SEO/AEO/GEO strategy and prioritisation | `docs/21-unified-strategy.md` |
+| Cross-platform comparison and decision matrix | `docs/42-platform-matrix.md` |
 | Diagnostics: eligibility | `docs/22-diagnostics-eligibility.md` |
 | Diagnostics: ranking, answer and citation | `docs/23-diagnostics-ranking-and-aeo.md` |
 | Diagnostics: technical and business impact | `docs/24-diagnostics-technical-and-business.md` |
@@ -75,6 +77,8 @@ Use it for any task involving:
 | Evaluation tests | `docs/31-evaluation-tests.md` |
 | Evaluation rubric and exercises | `docs/32-evaluation-rubric.md` |
 | Maintenance and source registry | `docs/33-maintenance-and-sources.md` |
+| Dated platform change log | `docs/41-platform-change-log.md` |
+| KPI definitions and formulas | `docs/43-kpi-library.md` |
 | Glossary | `docs/34-glossary.md` |
 | References | `docs/35-references.md` |
 
@@ -90,4 +94,4 @@ Use it for any task involving:
 
 ## Limitations
 
-This corpus was compiled in December 2026 from primary vendor documentation and published research. Platform behaviour changes; Part XIII defines the review cadence. Citation-selection internals are not publicly documented and are labelled as inference where discussed. Nothing here guarantees visibility in any engine.
+This corpus was compiled in December 2026 from primary vendor documentation and published research. Platform behaviour changes; `docs/33` defines the review cadence. Citation-selection internals are not publicly documented and are labelled as inference where discussed. Nothing here guarantees visibility in any engine.
