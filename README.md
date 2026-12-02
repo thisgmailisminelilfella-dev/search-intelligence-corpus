@@ -15,9 +15,9 @@ A structured operating manual for search visibility across **classical search**,
 It is designed to be used in two ways:
 
 - **by people:** mechanisms, diagnostics, procedures, templates and audits;
-- **by AI systems:** as a `SKILL.md` skill with evidence labels and explicit uncertainty.
+- **by AI systems:** as a [`SKILL.md`](SKILL.md) skill with evidence labels and explicit uncertainty.
 
-> **Scope note.** This corpus covers SEO, AEO and GEO equally. It does not claim to make a reader omniscient, and it does not guarantee visibility in any engine. Where evidence is thin, the text says so.
+> **Scope note.** This corpus covers SEO, AEO and GEO. It does not claim to make a reader omniscient, and it does not guarantee visibility in any engine. Where evidence is thin, the text says so.
 
 ---
 
@@ -30,12 +30,14 @@ It is designed to be used in two ways:
 | Understand the machinery | [`docs/01-foundations.md`](docs/01-foundations.md) |
 | Diagnose a problem | [`docs/22`](docs/22-diagnostics-eligibility.md) · [`docs/23`](docs/23-diagnostics-ranking-and-aeo.md) · [`docs/24`](docs/24-diagnostics-technical-and-business.md) |
 | Build a unified strategy | [`docs/21-unified-strategy.md`](docs/21-unified-strategy.md) |
+| Compare platforms | [`docs/42-platform-matrix.md`](docs/42-platform-matrix.md) |
+| Choose metrics | [`docs/43-kpi-library.md`](docs/43-kpi-library.md) |
 | Work on Google AI surfaces | [`docs/15-geo-google-platforms.md`](docs/15-geo-google-platforms.md) |
 | Work on Bing/Copilot | [`docs/16-geo-microsoft-copilot.md`](docs/16-geo-microsoft-copilot.md) |
 | Work on ChatGPT Search | [`docs/17-geo-openai-chatgpt.md`](docs/17-geo-openai-chatgpt.md) |
 | Work on Perplexity/Claude | [`docs/18-geo-perplexity-claude-others.md`](docs/18-geo-perplexity-claude-others.md) |
 | Test an AI's competence | [`docs/31`](docs/31-evaluation-tests.md) · [`docs/32`](docs/32-evaluation-rubric.md) |
-| Keep knowledge current | [`docs/33-maintenance-and-sources.md`](docs/33-maintenance-and-sources.md) |
+| Keep knowledge current | [`docs/33`](docs/33-maintenance-and-sources.md) · [`docs/41`](docs/41-platform-change-log.md) |
 
 ---
 
@@ -49,7 +51,7 @@ It is designed to be used in two ways:
 | **Main risk** | Being outranked | Present but not selected | Absent or misrepresented |
 | **Main measurement** | Rankings, clicks, conversions | Feature ownership, zero-click share | Citations, accuracy, referrals |
 
-They share crawl, index, rendering, structure and trust. They diverge at retrieval, selection and presentation. Part V resolves the conflicts.
+They share crawl, index, rendering, structure and trust. They diverge at retrieval, selection and presentation. [`docs/21`](docs/21-unified-strategy.md) resolves the conflicts.
 
 ---
 
@@ -75,6 +77,7 @@ They share crawl, index, rendering, structure and trust. They diverge at retriev
 - [Direct-answer architecture and voice](docs/11-aeo-direct-answers-and-voice.md)
 - [Trust, credibility and industry patterns](docs/12-aeo-trust-and-industry.md)
 - [Measurement, audits and implementation](docs/37-aeo-measurement-and-audits.md)
+- [Question pattern library](docs/40-aeo-question-patterns.md)
 
 ### Part IV — GEO
 - [Generative retrieval, grounding and citation](docs/13-geo-architecture.md)
@@ -89,6 +92,7 @@ They share crawl, index, rendering, structure and trust. They diverge at retriev
 
 ### Part V — Unified strategy
 - [Where the disciplines share, differ and conflict](docs/21-unified-strategy.md)
+- [Cross-platform comparison matrix](docs/42-platform-matrix.md)
 
 ### Part VI — Diagnostics
 - [Crawl, render, index and eligibility](docs/22-diagnostics-eligibility.md)
@@ -103,14 +107,14 @@ They share crawl, index, rendering, structure and trust. They diverge at retriev
 - [Reasoning frameworks](docs/30-reasoning-frameworks.md)
 - [Evaluation tests](docs/31-evaluation-tests.md) · [Evaluation rubric and exercises](docs/32-evaluation-rubric.md)
 - [Knowledge maintenance and source registry](docs/33-maintenance-and-sources.md)
+- [Dated platform change log](docs/41-platform-change-log.md)
+- [KPI library](docs/43-kpi-library.md)
 - [Glossary](docs/34-glossary.md)
 - [References](docs/35-references.md)
 
 ---
 
 ## Evidence labels
-
-Every substantive claim carries a label:
 
 | Label | Meaning |
 |---|---|
@@ -121,7 +125,7 @@ Every substantive claim carries a label:
 | `[DISPUTED]` | Conflicting evidence |
 | `[OUTDATED]` | Previously valid, superseded |
 
-Vendor claims about their own systems are treated as commitments, not independently verified facts. Citation-selection internals are not publicly documented and are labelled as inference.
+Vendor claims about their own systems are commitments, not independently verified facts. Citation-selection internals are not publicly documented and are labelled as inference.
 
 ---
 
@@ -130,20 +134,20 @@ Vendor claims about their own systems are treated as commitments, not independen
 - That any page can be guaranteed to rank, be quoted or be cited.
 - That SEO, AEO and GEO are interchangeable.
 - That llms.txt improves Google Search visibility (Google states it is not used).
-- That specific GEO tactics reliably increase citations in production systems (the published evidence is disputed after replication).
+- That specific GEO tactics reliably increase citations in production systems (published evidence is disputed after replication).
 - That a single number measures AI visibility.
 
 ---
 
 ## Maintenance
 
-Primary sources are registered in [docs/33](docs/33-maintenance-and-sources.md) with review cadences. Crawler names, controls and platform behaviour change; the registry records when each claim was verified and what superseded it.
+Primary sources are registered in [docs/33](docs/33-maintenance-and-sources.md) with review cadences, and dated changes are recorded in [docs/41](docs/41-platform-change-log.md). Crawler names, controls and platform behaviour change; the registry records when each claim was verified and what superseded it.
 
 ---
 
 ## Contributing
 
-Corrections are welcome, especially where a primary source contradicts a claim. Please include the documentation URL, the date verified and a quotation of the relevant passage. Do not add claims that cannot be sourced.
+Corrections are welcome, especially where a primary source contradicts a claim. Include the documentation URL, the date verified and a quotation of the relevant passage. Do not add claims that cannot be sourced.
 
 ## Licence
 
