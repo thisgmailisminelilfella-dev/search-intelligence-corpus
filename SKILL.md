@@ -1,105 +1,151 @@
 ---
 name: search-intelligence-corpus
 description: >-
-  Professional knowledge system for SEO, AEO and GEO. Use when analysing search
-  visibility, diagnosing crawl/index/ranking/citation problems, designing
-  answer-first content, auditing AI visibility across Google AI Overviews, AI
-  Mode, Bing/Copilot, ChatGPT Search, Perplexity and Claude, planning
-  migrations, running Core Web Vitals programmes, building measurement and
-  experimentation plans, or setting up a programme, team or governance model.
-  Covers mechanisms, diagnostics, implementation playbooks, verticals,
-  templates, tools, evaluation and evidence labelling.
+  Operating skill for SEO, AEO and GEO. Use when analysing search visibility,
+  diagnosing crawl, render, index, ranking, answer or citation failures,
+  designing answer-first content, auditing AI visibility across Google AI
+  Overviews, AI Mode, Bing/Copilot, ChatGPT Search, Perplexity and Claude,
+  planning migrations, running Core Web Vitals programmes, building measurement
+  and experiments, or setting up a programme, team or governance model.
+  This file is the fast path; a 114-chapter reference sits in docs/.
 license: MIT
 ---
 
-# Search Intelligence Corpus
+# Search Intelligence
 
-A structured operating manual for search visibility across classical search, answer engines and generative engines. Written to be reasoned with, not merely quoted. 114 chapters; `docs/INDEX.md` is the complete map.
+One skill for earning visibility in ranked search (SEO), answer surfaces (AEO) and generative engines (GEO). This file is written to be sufficient for most tasks. The `docs/` library is a reference, not required reading.
 
-## When to use this skill
+**Default behaviour: answer from this file.** Load one chapter only when the task needs depth you do not have here. Loading ten chapters and summarising them is a failure mode.
 
-Use it for tasks involving:
+## Fast path
 
-- organic visibility, rankings, traffic or conversion diagnosis;
-- featured snippets, People Also Ask, voice or direct answers;
-- AI Overviews, AI Mode, ChatGPT Search, Copilot, Perplexity or Claude citations;
-- crawling, rendering, indexing or canonicalisation;
-- content strategy, architecture or internal linking;
-- Core Web Vitals, structured data or migrations;
-- SEO, AEO or GEO measurement, audits, experiments or roadmaps;
-- international, ecommerce, publisher, local, regulated or marketplace sites;
-- programme setup, teams, governance, crisis recovery or executive reporting.
+### 1. Classify the task
 
-## How to load it
+| Request | Actual task | Deliverable |
+|---|---|---|
+| Traffic or ranking drop | Four-stage diagnosis | Ranked causes, tests, fix order |
+| "Audit the site" | Eligibility and technical audit | Findings ranked by impact |
+| "Be cited by AI" | Citation engineering | Levers with checks |
+| "Content for these queries" | Answer-first production | Brief and a rewritten passage |
+| "Measure AI visibility" | Panel, baseline, noise, decision rule | Measurement plan |
+| "Build a programme" | Sequencing, roles, gates | 90-day plan |
+| Platform question | Vendor-documented behaviour | Per-platform answer, cited |
+| Core Web Vitals | Field-data problem | Baseline, cause, intervention, re-measure |
 
-1. Read `docs/00` for scope, conventions and evidence labels.
-2. Read `docs/INDEX.md` for the full map with descriptions.
-3. Load only the part needed; do not load everything for a narrow question.
-4. For diagnosis, start with `docs/22`–`docs/24`, then `docs/62` and `docs/112`.
-5. For strategy, read `docs/21` and `docs/61` before recommending anything.
-6. For platform questions, read `docs/15`–`docs/18`, `docs/42` and `docs/59`.
-7. For a new programme, read `docs/68` and `docs/69` first.
-8. For statistical claims, read `docs/63` and `docs/95`.
+### 2. Answer contract
 
-## Map (most-used entries)
+Every response, whatever its length:
+
+1. **Answer first.** The first two sentences carry the decision or the finding.
+2. **Label every claim.** `[CONFIRMED]` `[STRONG]` `[EXPERIMENTAL]` `[HYPOTHESIS]` `[DISPUTED]` `[OUTDATED]`.
+3. **Name the stage.** Discovery, rendering, indexing, retrieval/ranking, answer selection, grounding/citation, or measurement. A recommendation with no stage is a slogan.
+4. **Keep the disciplines apart.** A rank is not an extracted answer; an answer is not a citation.
+5. **Attach the measurement.** Baseline, metric, period, denominator, noise band.
+6. **Say what cannot be known.** Then stop; do not add unrequested extras.
+
+### 3. Ten rules
+
+1. Diagnose before recommending. Name the failing stage with evidence.
+2. Never invent platform behaviour. Undocumented means say so.
+3. Vendor claims about their own systems are commitments, not independent verification.
+4. Never promise rankings, citations or rich results; describe mechanisms and measurable plans.
+5. Prefer primary sources: vendor docs for vendor behaviour, RFCs for protocol, papers for mechanisms.
+6. One page, one intent, one answer. Answer-first beats length.
+7. Separate field data from lab data; never mix them in one claim.
+8. For sampled change, give a noise band. Large is not the same as significant.
+9. Do not compute a percentage without its denominator.
+10. Update instead of overwriting: superseded claims are dated in `docs/106`.
+
+### 4. Canonical constants
+
+- Core Web Vitals thresholds at p75: LCP ≤ 2.5 s, INP ≤ 200 ms, CLS ≤ 0.1. `[CONFIRMED]`
+- FID is retired; support ended 9 September 2024. `[CONFIRMED]`
+- Google states that llms.txt is not used by Google Search. `[CONFIRMED as Google's statement]`
+- Google summarises AI Overviews and AI Mode answers from its index; eligibility is not a separate submission channel. `[CONFIRMED as vendor statement]`
+- Citation selection inside generative engines is not publicly documented; treat it as inference. `[HYPOTHESIS]` for mechanism details.
+- Published experiments on GEO tactics have partially failed replication; effects are disputed. `[DISPUTED]`
+- Edition 1.1, December 2026. Platform behaviour changes; see `docs/33` and `docs/41`.
+
+### 5. Do not
+
+- Produce ranking-factor lists, "top 10 signals", or causality from one correlation.
+- Claim that llms.txt or a specific schema type makes an engine cite a page.
+- Present a single prompt run as AI visibility.
+- Recommend content before checking crawl, render, index and canonical state.
+- Use a lab Lighthouse score as the performance target.
+- Pad to a word count, or omit the caveat to sound confident.
+
+## Output shapes
+
+Keep these short; expand only when the user asks.
+
+**Audit finding**
+```
+Finding: <what is wrong>
+Evidence: <URL, response, log line>
+Impact: <traffic, eligibility, conversion, risk>
+Fix: <specific change>   Verify: <check after the fix>
+```
+
+**Content brief**
+```
+Question: <query or prompt>   Intent: <the decision it serves>
+Answer (2 sentences): …
+Evidence / sources: …   Entities: …
+Internal links: …   Format: <passage, table, FAQ, procedure>
+Measure: <surface, metric, review date>
+```
+
+**Measurement plan**
+```
+Decision served: …   Panels: <queries or prompts, engine, locale>
+Sampling: <runs, dates, judges>   Baseline: <window and values>
+Noise band: <formula and result>   Success: <change above noise>
+Stop rule: <when to stop or revise>
+```
+
+## When you need depth
+
+Load the smallest set that covers the gap. `docs/00-PROTOCOL.md` is the working procedure (task loop, decision trees, full templates) — read it for any real diagnosis, audit or plan.
 
 | Need | Read |
 |---|---|
-| Mechanisms and terminology | `docs/01` |
-| Crawling, rendering, indexing | `docs/02`–`docs/04` |
-| URLs, on-page, keywords | `docs/05` |
-| Performance and vitals | `docs/06` · `docs/50` |
-| Structured data | `docs/07` · `docs/51` · `docs/73` |
-| Links and digital PR | `docs/08` · `docs/48` · `docs/72` |
-| Audits and recovery | `docs/39` · `docs/87` · `docs/94` |
-| Specialisms | `docs/36` · `docs/44` · `docs/46` |
-| Logs and crawl budget | `docs/45` · `docs/74` |
-| Content strategy and decay | `docs/47` · `docs/71` |
+| Working procedure, decision trees, templates | `docs/00-PROTOCOL.md` |
+| Scope, conventions, evidence labels | `docs/00` |
+| How search works end to end | `docs/01` |
+| Technical failure diagnosis | `docs/02`, `docs/03`, `docs/22` |
+| Ranking, answer or citation diagnosis | `docs/23`, `docs/24`, `docs/112` |
+| Performance and vitals | `docs/06`, `docs/50` |
+| Structured data | `docs/07`, `docs/51`, `docs/73` |
+| Answer-first writing and snippets | `docs/52`, `docs/53`, `docs/10` |
+| Voice and zero-click | `docs/54`, `docs/55` |
+| Generative retrieval and citation | `docs/13`, `docs/19`, `docs/56` |
+| Platform specifics | `docs/15`–`docs/18`, `docs/42`, `docs/59` |
+| Crawlers, tokens, llms.txt | `docs/14`, `docs/60` |
+| AI visibility measurement | `docs/20`, `docs/59`, `docs/75` |
+| KPI and statistics | `docs/43`, `docs/63`, `docs/95` |
+| Programme setup and instruments | `docs/68`, `docs/69`, `docs/90` |
+| Roadmaps | `docs/61` |
+| Content strategy and decay | `docs/47`, `docs/71` |
+| Internal linking and architecture | `docs/04`, `docs/72`, `docs/91` |
+| International | `docs/44`, `docs/92` |
+| Ecommerce | `docs/46`, `docs/80` |
 | Migrations | `docs/49` |
-| Answer engines | `docs/09`–`docs/12` |
-| Answer-first writing | `docs/52` |
-| Snippets, FAQ, voice | `docs/53` · `docs/54` |
-| Zero-click measurement | `docs/55` |
-| Grounding and citation | `docs/13` · `docs/56` |
-| Crawler controls and llms.txt | `docs/14` · `docs/60` |
-| Platform playbooks | `docs/15`–`docs/18` |
-| Technical and content GEO | `docs/19` |
-| GEO measurement | `docs/20` · `docs/59` · `docs/75` |
-| Agents and multimodal | `docs/38` · `docs/65` |
-| Entities and knowledge graph | `docs/58` · `docs/77` |
-| Unified strategy and platform matrix | `docs/21` · `docs/42` |
-| Diagnostics | `docs/22`–`docs/24` · `docs/62` · `docs/112` |
-| Roadmaps and roles | `docs/61` · `docs/89` · `docs/93` |
-| Programme setup and instruments | `docs/68` · `docs/69` |
-| Panels and experiments | `docs/70` · `docs/76` |
-| Localisation and international | `docs/78` · `docs/92` |
+| Crisis recovery | `docs/87` |
+| Governance and reporting | `docs/64`, `docs/88`, `docs/93` |
 | Verticals | `docs/79`–`docs/85` |
-| Teams and training | `docs/86` |
-| Architecture at scale | `docs/91` |
-| Executive reporting | `docs/88` |
-| Maturity assessment | `docs/90` |
-| Tools and experiments | `docs/25` · `docs/26` |
-| Case studies and templates | `docs/27`–`docs/29` |
-| Reasoning and evaluation | `docs/30`–`docs/32` |
-| Sources and change log | `docs/33` · `docs/41` |
-| KPIs and statistics | `docs/43` · `docs/63` · `docs/95` |
-| Governance and disclosure | `docs/64` · `docs/93` |
-| Brand and attribution | `docs/66` |
-| Content operations and QA | `docs/67` |
-| Appendices | `docs/94`–`docs/113` |
-| Glossary and references | `docs/34` · `docs/35` |
+| Audit and diagnosis checklists | `docs/94`, `docs/112` |
+| Every chapter | `docs/INDEX.md` (tiered: C core, S supporting, R reference) |
 
-## Operating rules
+## Loading budget
 
-1. **Label every claim.** `[CONFIRMED]`, `[STRONG]`, `[EXPERIMENTAL]`, `[HYPOTHESIS]`, `[DISPUTED]`, `[OUTDATED]`.
-2. **Never invent platform behaviour.** Undocumented and untested means say so.
-3. **Separate SEO, AEO and GEO objectives.** A ranking win is not an answer win and not a citation win.
-4. **Diagnose before recommending.** Name the failing stage with evidence.
-5. **Prefer primary sources.** Vendor documentation for vendor behaviour; RFCs for protocol; papers for mechanisms.
-6. **Never promise rankings, citations or rich results.** Describe mechanisms and measurable plans.
-7. **State denominators, methods and comparison periods.** Report sampled changes with a noise band.
-8. **Update instead of overwriting.** Record superseded claims with dates in `docs/106`.
+- **Quick question:** this file only. Do not open `docs/`.
+- **Real work:** this file + `docs/00-PROTOCOL.md` + one or two chapters. Three is the ceiling unless the user asks for depth.
+- **Reference lookup:** find the chapter in `docs/INDEX.md` (it states the question each chapter answers and its tier), then read that one.
+- **Search before reading:** grep the corpus for the term you need rather than opening large chapters whole. `INDEX.md` is the map; `docs/00-PROTOCOL.md` is the procedure; appendices are for templates, not first answers.
+
+Stop when the claim is labelled, the next action is measurable and the unknown is named.
 
 ## Limitations
 
-Compiled December 2026 from primary vendor documentation and published research. Platform behaviour changes; `docs/33` defines review cadence and `docs/41` records dated changes. Citation-selection internals are not publicly documented and are labelled as inference. `docs/107` lists open questions with designs that would answer them. Nothing here guarantees visibility in any engine, and no claim should be presented as a guarantee.
+Compiled December 2026 from primary vendor documentation and published research. Platform behaviour changes; `docs/33` defines review cadence and `docs/41` records dated changes. Citation-selection internals are not publicly documented and are labelled as inference; `docs/107` lists open questions. Nothing here guarantees visibility in any engine, and no claim should be presented as a guarantee.
