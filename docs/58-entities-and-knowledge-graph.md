@@ -14,6 +14,8 @@
 
 You control the lower levels and influence the upper levels. Claims you cannot substantiate at the concept level are the main source of entity confusion.
 
+The hierarchy matters because engines resolve a mention to the most specific entity they can. If your product is described only at the concept level, the engine may answer questions about it with a competitor's definition of the category.
+
 ## 58.2 Identity consistency
 
 Facts that must match everywhere they appear:
@@ -27,12 +29,25 @@ Facts that must match everywhere they appear:
 
 A single mismatch creates a competing entity. Audit quarterly. [STRONG]
 
+A practical audit table: for each fact, record the official value and every place it appears, then mark matches and mismatches.
+
+| Fact | Official value source | Checked places |
+|---|---|---|
+| Legal name | Registry or company documents | Site footer, about page, markup, social bios |
+| Phone | The number you actually answer | Site, listings, markup, directories |
+| Founder role | Current official bio | Site, press page, profiles, markup |
+| Product names | Product documentation | Catalogue, help centre, feeds |
+
 ## 58.3 sameAs and disambiguation
 
-- Use sameAs links to authoritative profiles (official social accounts, registry entries, known databases).
-- Do not use sameAs for every mention that appears in the press; those are citations, not identities.
+- Use sameAs links to authoritative profiles: official social accounts, registry entries, known databases.
+- Do not use sameAs for every press mention; those are citations, not identities.
 - Include Wikidata where a real item exists; do not create items for marketing purposes. [CONFIRMED: Wikidata notability rules]
 - Keep the official site canonical for the entity; avoid duplicate about pages under different paths.
+
+Disambiguation is the work of making sure a wrong entity does not absorb your facts. Common causes: a similarly named company, a former brand name, a person with the same name, a translated brand name.
+
+When you find a competing entity, the fix is almost always a correction at the source, not a new page. Publish the current name and role on the official site, keep old names visible in a changelog, and ensure redirects do not point at a stale description.
 
 ## 58.4 Author entities
 
@@ -43,6 +58,8 @@ Authors are the strongest provenance signal available to most sites.
 - Bio content that demonstrates topical expertise, not a description of hobbies.
 - A consistent author name across every article; aliases fragment identity.
 
+The attribution rule: the author named on the page, in the markup, and in the byline should be the same string. Engines resolve strings, and three variants of one name resolve to three candidates.
+
 ## 58.5 Products and offers
 
 - Product markup with brand, identifiers and offers.
@@ -50,14 +67,19 @@ Authors are the strongest provenance signal available to most sites.
 - A stable product URL per product; variant URLs only where demand justifies them.
 - Versioning: keep the same product page across versions where possible, and describe changes in the copy.
 
+A common failure: a discontinued product keeps an old price in markup, and the answer engine quotes a number that no longer exists. Remove offers you cannot fulfil rather than leaving stale ones.
+
 ## 58.6 Measuring entity health
 
-Practical checks, monthly:
+Monthly checks:
 
-1. Search for the brand name and the founder name; inspect the panel or the assistant answer.
-2. Search for the product line; check that the official page is the first source used.
+1. Search the brand name and the founder name; inspect the panel or assistant answer.
+2. Search the product line; check that the official page is the first source used.
 3. Ask an engine a question about the company; verify facts against official data.
-4. Check for competing entities: similarly named companies, misspellings, old names.
+4. Check for competing entities: similar names, misspellings, former names.
+5. Record accuracy separately from presence; being represented wrongly is worse than being absent.
+
+A simple scorecard per entity: presence (appears in answers), accuracy (facts correct), coverage (the facts you care about are all represented), and control (the official page is the cited source). Score each 0 to 2 and track monthly; the movement is more useful than the absolute score.
 
 ## 58.7 Diagnostic table
 
@@ -68,3 +90,4 @@ Practical checks, monthly:
 | Product facts wrong | Feed mismatch | Inventory source of truth |
 | Author not credited | Inconsistent name or no author page | Author entity and markup |
 | Old brand name still shown | No redirect or no disambiguation | Old site and updated profiles |
+| Entity merged with a namesake | Weak identifiers | Registry identifiers and sameAs |
