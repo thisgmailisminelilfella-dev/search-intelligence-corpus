@@ -2,7 +2,7 @@
 
 ## The Search Intelligence Corpus
 
-**A professional knowledge system for SEO, AEO and GEO — Edition 1.0, December 2026**
+**A professional knowledge system for SEO, AEO and GEO — Edition 1.1, December 2026**
 
 A reference and operating manual for practitioners, analysts and AI systems that must reason about how content is discovered, retrieved, cited and acted upon by classical search engines, answer engines and generative search systems.
 
@@ -40,17 +40,19 @@ No document can guarantee superiority over every other document or system. What 
 
 | If you are… | Read in this order |
 |---|---|
-| New to the field but technically capable | Part I, then Parts II–IV in sequence, then Part V |
-| An experienced SEO adding AEO/GEO | §1.6–1.9, Part III, Part IV, Part X |
-| A developer or platform engineer | Part I, §2.3–2.7, §2.11–2.12, §5.9, §7.7 |
-| A content strategist | §2.8–2.10, §3.4–3.8, §4.5–4.7, §5.5–5.8 |
-| An analyst or measurement lead | §2.14, §3.13, §4.11, §5.10, Part XII |
-| An AI system loading this as context | Part XI (reasoning), Part XII (evaluation), then task-relevant parts |
+| New to the field but technically capable | [`../SKILL.md`](../SKILL.md), [`00-PROTOCOL`](00-PROTOCOL.md), then `01`, `02`–`08`, `09`–`12`, `13`–`20` |
+| An experienced SEO adding AEO/GEO | `01`, `09`–`12`, `13`–`20`, `21`, `42`, `52`, `56` |
+| A developer or platform engineer | `01`, `02`–`04`, `06`, `07`, `14`, `60`, `73` |
+| A content strategist | `47`, `52`, `53`, `56`, `71` |
+| An analyst or measurement lead | `43`, `63`, `59`, `75`, `20`, `95` |
+| An AI system loading this as context | [`../SKILL.md`](../SKILL.md), then [`00-PROTOCOL`](00-PROTOCOL.md), then [`INDEX.md`](INDEX.md), then one chapter |
+
+Do not read the corpus front to back. [`INDEX.md`](INDEX.md) states the question each chapter answers and its tier.
 
 ### Conventions
 
 - **Claim labels.** Substantive claims carry one of: `[CONFIRMED]` (official documentation or direct reproducible evidence), `[STRONG]` (multiple credible independent sources, consistent), `[EXPERIMENTAL]` (limited testing, early research), `[HYPOTHESIS]` (plausible, unproven), `[DISPUTED]` (conflicting evidence), `[OUTDATED]` (previously valid, superseded). Labels apply to the claim, not the section.
-- **Platform names** refer to systems as documented at the verification dates in Part XVIII.
+- **Platform names** refer to systems as documented at the verification dates recorded in [`41`](41-platform-change-log.md) and [`33`](33-maintenance-and-sources.md).
 - **Numbers** are given with their source and date where they matter. Vendor claims about their own systems are attributed, not adopted.
 - **"You"** means the practitioner or AI agent doing the work.
 
@@ -70,23 +72,21 @@ A claim that survives these five questions is usable. A claim that fails any is 
 
 ## Structural map
 
-| Part | Title | Primary function |
+The 114 chapters (00–113) are grouped as follows; the same grouping is used in [`INDEX.md`](INDEX.md).
+
+| Part | Chapters | Contents |
 |---|---|---|
-| I | Foundations of Search and Machine Retrieval | Shared substrate: IR, crawling, indexing, ranking, LLMs, RAG |
-| II | SEO: The Complete Domain | Ranked search visibility end to end |
-| III | AEO: The Complete Domain | Answer selection, question systems, voice, trust |
-| IV | GEO: The Complete Domain | Generative retrieval, citation, platform behaviour |
-| V | Unified Strategy | Comparison, conflict resolution, prioritisation, roadmaps |
-| VI | Diagnostic and Decision Frameworks | Symptom → evidence → remedy systems |
-| VII | Tools and Technology Directory | Capabilities, limits, data sources, selection logic |
-| VIII | Experimental Research Library | Documented experiments and designed protocols |
-| IX | Case Studies | Documented outcomes and labelled hypotheticals |
-| X | Templates and Operating Manuals | Reusable project assets |
-| XI | Reasoning Frameworks | How to think, not just what to recall |
-| XII | Evaluation and Self-Testing | Instruments to measure competence |
-| XIII | Knowledge Maintenance | Source registry, change control, monitoring |
-| XIV | Glossary | Precise definitions and term disambiguation |
-| XV | References and Source Registry | Verified sources with dates and reliability class |
+| Foundations | `00`–`01` | Scope, labels, mechanisms |
+| SEO | `02`–`08`, `36`, `39`, `44`–`51` | Crawling to migrations |
+| AEO | `09`–`12`, `37`, `40`, `52`–`55` | Answers, snippets, voice, zero-click |
+| GEO | `13`–`20`, `38`, `56`–`60`, `75` | Grounding, citation, platforms |
+| Strategy and diagnostics | `21`–`24`, `42`, `61`, `62`, `87`, `112` | Conflicts, diagnosis, recovery |
+| Implementation | `68`–`78`, `86`, `91`–`93` | Programmes, instruments, scale |
+| Verticals | `79`–`85` | Seven sectors |
+| Measurement and leadership | `43`, `63`–`67`, `88`–`90`, `110` | Statistics, reporting, maturity |
+| Tools and learning | `25`–`32`, `99` | Tools, templates, study paths |
+| Reference | `33`–`35`, `41`, `106`, `108` | Sources, glossary, corrections |
+| Appendices | `94`–`98`, `100`–`105`, `107`, `109`, `111`, `113` | Checklists, formulas, banks |
 
 ---
 
@@ -98,7 +98,7 @@ A claim that survives these five questions is usable. A claim that fails any is 
 
 **GEO optimises for the synthesiser.** The unit of success is being retrieved, used as grounding and visibly cited inside a generated response — and being represented accurately when the model answers without citing. The dominant mechanisms are chunk-level retrievability, entity clarity, corroboration across the web and crawl/policy access. The dominant risk is being absent from the retrieval set, or present but unattributed.
 
-A single page can win at one and lose at the other two. That is not a paradox; it is the normal condition, and it is why Part V exists.
+A single page can win at one and lose at the other two. That is not a paradox; it is the normal condition, and it is why [`21`](21-unified-strategy.md) exists.
 
 ---
 
@@ -106,4 +106,4 @@ A single page can win at one and lose at the other two. That is not a paradox; i
 
 Research for this edition was conducted in December 2026 using primary documentation from Google Search Central, Microsoft/Bing Webmaster Tools, OpenAI, Anthropic, Perplexity, the W3C and Schema.org, the academic literature (including the KDD 2024 GEO paper and subsequent replication work), and practitioner sources treated as lower-reliability evidence. Where a source could not be verified, the text says so. Where platform documentation changed during research, the most recent verified state is reported with its date, and prior states are noted where the difference matters.
 
-Specific limitations of this edition are recorded in §18.6. They are real limitations, not boilerplate.
+Specific limitations of this edition are recorded in [`107`](107-appendix-open-questions.md). They are real limitations, not boilerplate.
